@@ -51,6 +51,7 @@
       <label class="l" for="suEmail">이메일 (로그인할 때 씀)</label><input class="f" id="suEmail" type="email" autocomplete="username" required>
       <label class="l" for="suPw">비밀번호 (8자 이상)</label><input class="f" id="suPw" type="password" autocomplete="new-password" minlength="8" required>
       <label class="l" for="suPw2">비밀번호 다시</label><input class="f" id="suPw2" type="password" autocomplete="new-password" minlength="8" required>
+      <label class="chk" style="margin-top:14px"><input type="checkbox" id="suAgree"> <span>(필수) 만 14세 이상이고, 개인정보 수집·이용에 동의해요</span></label><button type="button" class="btn ghost sm" data-prv="1">개인정보 안내 보기</button>
       <button class="btn" style="width:100%;margin-top:16px" id="suBtn">가입 신청</button>
     </form>
     <p class="muted" id="lgMsg" style="min-height:1.5em;margin:10px 0 0"></p>
@@ -104,6 +105,8 @@
   <div class="card" id="tryCard"><h3>🧪 여행사 화면 체험하기</h3><p class="muted">가입한 여행사가 보는 화면 그대로 써 볼 수 있어요. 설정을 저장하고 견적을 만들어도 실제 업체에는 아무 영향이 없어요.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="tryOwner">대표 화면</button><button class="btn" id="trySet">대표의 설정 화면</button><button class="btn ghost" id="tryStaff">직원 화면</button><button class="btn ghost" id="tryJoin">가입부터 해 보기</button></div></div>
   <div class="card" id="coCard"><h3>가입 업체 <span id="coCount" class="pill"></span></h3><p class="muted">상호·대표자·전화번호와 사용 상태예요.</p><div id="coList"></div></div>
+  <div class="card" id="spCard"><h3>예비 관리자</h3><p class="muted">내 계정에 문제가 생겨도 승인을 이어 갈 수 있게, 한 명을 더 정해 두세요. 넣을 사람이 먼저 이 앱에서 <b>가입 신청</b>을 해야 해요.</p><div id="spList"></div>
+    <div id="spAdd" class="hide" style="display:flex;gap:8px;margin-top:10px"><input class="f" id="spEm" type="email" placeholder="예비 관리자 이메일" aria-label="예비 관리자 이메일"><button class="btn" id="spGo" type="button" style="white-space:nowrap">넣기</button></div></div>
   <div class="card"><details><summary style="cursor:pointer;font-weight:800">앱을 열 수 있는 주소 (고칠 일이 거의 없어요)</summary><label class="l" for="lcOrg">한 줄에 하나</label><textarea class="f" id="lcOrg" style="min-height:70px"></textarea><button class="btn ghost" id="lcSave" style="margin-top:10px">주소 저장</button></details></div>
   <button class="btn ghost" id="devOut" style="width:100%">로그아웃</button>
 </section>
@@ -165,7 +168,7 @@
   <button class="btn ghost coOnly" id="coPv2" style="width:100%;min-height:46px;margin-bottom:8px">👀 견적서 미리보기</button><button class="btn coOnly" id="setSave" style="width:100%;min-height:50px">설정 저장</button>
   <p class="muted" id="setMsg"></p>
   <p class="muted" id="roInfo"></p>
-  <p class="muted" style="text-align:center;margin:24px 0 0;font-size:12px"><b id="maker">개발·제작 KAEL Partners</b><br>승인받은 개별 회사 전용 프로그램이에요. 무단 복제·배포를 금지합니다.<br>© 2026 KAEL Partners</p>
+  <p class="muted" style="text-align:center;margin:24px 0 0;font-size:12px"><b id="maker">개발·제작 KAEL Partners</b><br>승인받은 개별 회사 전용 프로그램이에요. 무단 복제·배포를 금지합니다.<br>© 2026 KAEL Partners<br><button type="button" class="btn ghost sm" data-prv="1" style="margin-top:8px">개인정보 안내</button></p>
 </section>
 
 <style>.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(10px);background:var(--ink);color:#fff;padding:10px 14px 10px 16px;border-radius:24px;font-weight:700;opacity:0;transition:.2s;pointer-events:none;z-index:50;display:flex;gap:10px;align-items:center;max-width:min(92vw,480px);font-size:14px}.toast.on{opacity:1;transform:translateX(-50%);pointer-events:auto}.dlg{position:fixed;inset:0;background:#0008;display:grid;place-items:center;padding:20px;z-index:60}.dlg>div{background:#fff;border-radius:16px;padding:18px;max-width:440px;width:100%}.dlg p{margin:0 0 16px;font-weight:700;white-space:pre-line}.dlg .b{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}.html2pdf__overlay{pointer-events:none!important}#pdfHost,.fshost{position:fixed;left:-10000px;top:0;width:794px;background:#fff}</style>
