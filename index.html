@@ -95,12 +95,13 @@
 
 <style>#setV{padding-bottom:40px}.logo{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.logo img{max-height:60px;max-width:200px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}.code{font-family:ui-monospace,Consolas,monospace;font-size:12px;background:#f3f5f6;border-radius:8px;padding:8px;word-break:break-all}</style>
 <section id="devV" class="wrap hide">
-  <div class="lhead"><h2>업체·기기 관리</h2></div>
+  <div class="lhead"><h2>관리자 화면</h2></div>
   <p class="muted" style="margin:-4px 0 12px">이 화면은 관리자 계정에서만 열려요. 업체의 대표나 직원에게는 보이지 않아요.</p>
   <div class="card int" id="dvCard"><h3>승인 대기 <span id="dvCount" class="pill"></span></h3><p class="muted">가입 신청한 사람과 새 기기가 여기에 나와요. 상대방 화면의 <b>기기 코드</b>와 같은지 확인하고 승인하세요.</p>
     <div id="dvList" class="dvl"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn gold" id="invBtn">📨 설치 안내 보내기</button><button class="btn ghost" id="dvRefresh">새로 고침</button></div></div>
   <div class="card" id="coCard"><h3>가입 업체 <span id="coCount" class="pill"></span></h3><p class="muted">상호·대표자·전화번호와 사용 상태예요.</p><div id="coList"></div></div>
   <div class="card"><details><summary style="cursor:pointer;font-weight:800">앱을 열 수 있는 주소 (고칠 일이 거의 없어요)</summary><label class="l" for="lcOrg">한 줄에 하나</label><textarea class="f" id="lcOrg" style="min-height:70px"></textarea><button class="btn ghost" id="lcSave" style="margin-top:10px">주소 저장</button></details></div>
+  <div class="card"><h3>내 시험용 견적</h3><p class="muted">기능을 시험하거나 보여 줄 때 쓰는 관리자만의 자리예요. 업체에는 보이지 않아요.</p><button class="btn ghost" id="devList">시험용 견적 열기</button></div>
   <button class="btn ghost" id="devOut" style="width:100%">로그아웃</button>
 </section>
 <section id="setV" class="wrap hide">
