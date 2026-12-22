@@ -1,0 +1,55 @@
+{
+  "id": "./",
+  "name": "아일랜드 여행사 견적",
+  "short_name": "아일랜드 견적",
+  "description": "아일랜드 여행사 견적·일정표·계약서 작성 — PC와 휴대폰이 함께 연동돼요",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "categories": [
+    "business",
+    "travel",
+    "productivity"
+  ],
+  "background_color": "#f5f2ec",
+  "theme_color": "#15284a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "shot-wide.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "PC에서 견적 목록"
+    },
+    {
+      "src": "shot-phone.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "휴대폰에서 견적 목록"
+    }
+  ]
+}
