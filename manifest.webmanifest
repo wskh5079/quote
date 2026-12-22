@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "아일랜드 여행사 견적",
-  "short_name": "아일랜드 견적",
-  "description": "아일랜드 여행사 견적·일정표·계약서 작성 — PC와 휴대폰이 함께 연동돼요",
+  "name": "여행견적",
+  "short_name": "여행견적",
+  "description": "여행사 견적·일정표·계약서 작성 — PC와 휴대폰이 함께 연동돼요",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
